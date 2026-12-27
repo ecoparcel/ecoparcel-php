@@ -1,0 +1,10 @@
+{
+  "name": "ecoparcel/sdk",
+  "description": "PHP client of the Ecoparcel API: compare services, book, pay, print labels and track",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://www.ecoparcel.eu/docs/",
+  "authors": [{"name": "Ecoparcel"}],
+  "require": {"php": ">=8.1", "ext-curl": "*", "ext-json": "*"},
+  "autoload": {"psr-4": {"Ecoparcel\\Sdk\\": "src/"}}
+}

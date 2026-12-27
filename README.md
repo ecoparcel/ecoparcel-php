@@ -2,6 +2,8 @@
 
 [![CI](https://github.com/ecoparcel/ecoparcel-php/actions/workflows/ci.yml/badge.svg)](https://github.com/ecoparcel/ecoparcel-php/actions/workflows/ci.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green.svg)](https://github.com/ecoparcel/ecoparcel-php/blob/main/LICENSE)
 
+[Ecoparcel](https://www.ecoparcel.eu/) · [Developer docs](https://www.ecoparcel.eu/docs/) · [API reference](https://www.ecoparcel.eu/docs/api/) · [All SDKs](https://www.ecoparcel.eu/docs/sdk/)
+
 Ecoparcel is a courier for parcels and pallets across Europe. This SDK has one method for each of the 14 calls of the Ecoparcel API v2. PHP 8.1 or newer with the `curl` and `json` extensions, nothing else.
 
 ```bash
@@ -18,12 +20,12 @@ use Ecoparcel\Sdk\Client;
 $client = new Client(getenv('ECOPARCEL_API_KEY') ?: null);
 $order = $client->createOrder(
     shipper: [
-        'contact_name' => 'Jonas Jonaitis',
-        'address' => 'Ozo g. 25',
-        'city' => 'Vilnius',
-        'postcode' => '07150',
-        'country' => 'LT',
-        'phone' => '+37060000000',
+        'contact_name' => 'Carlos Moreno',
+        'address' => 'Calle Mayor 5',
+        'city' => 'Madrid',
+        'postcode' => '28013',
+        'country' => 'ES',
+        'phone' => '+34910000000',
         'email' => 'shop@example.com',
     ],
     consignee: [

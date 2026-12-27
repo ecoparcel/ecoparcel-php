@@ -10,7 +10,7 @@ require __DIR__ . '/../autoload.php';
 
 $client = new Client(getenv('ECOPARCEL_API_KEY') ?: null);
 $quote = $client->getQuote(
-    shipper: ['country' => 'LT', 'postcode' => '07150'],
+    shipper: ['country' => 'ES', 'postcode' => '28013'],
     consignee: ['country' => 'DE', 'postcode' => '10115'],
     parcels: [['weight' => 2, 'length' => 30, 'width' => 20, 'height' => 10]],
 );

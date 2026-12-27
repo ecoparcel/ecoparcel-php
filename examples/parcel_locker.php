@@ -19,12 +19,12 @@ function choose(array $points): ServicePoint
 $client = new Client(getenv('ECOPARCEL_API_KEY') ?: null);
 $draft = $client->createOrder(
     shipper: [
-        'contact_name' => 'Jonas Jonaitis',
-        'address' => 'Ozo g. 25',
-        'city' => 'Vilnius',
-        'postcode' => '07150',
-        'country' => 'LT',
-        'phone' => '+37060000000',
+        'contact_name' => 'Carlos Moreno',
+        'address' => 'Calle Mayor 5',
+        'city' => 'Madrid',
+        'postcode' => '28013',
+        'country' => 'ES',
+        'phone' => '+34910000000',
         'email' => 'shop@example.com',
     ],
     consignee: [

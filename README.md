@@ -1,3 +1,5 @@
+[![Ecoparcel](https://raw.githubusercontent.com/ecoparcel/ecoparcel-php/main/.github/ecoparcel.png)](https://www.ecoparcel.eu/)
+
 # Ecoparcel for PHP
 
 [![CI](https://github.com/ecoparcel/ecoparcel-php/actions/workflows/ci.yml/badge.svg)](https://github.com/ecoparcel/ecoparcel-php/actions/workflows/ci.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green.svg)](https://github.com/ecoparcel/ecoparcel-php/blob/main/LICENSE)

@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Ecoparcel\Sdk\Api;
 
-/** Where one parcel stands. `delivery_ready` waits at a locker or parcel shop; `completed` is delivered. */
+/** Where one parcel stands. `delivery_ready` is out for delivery; `completed` is delivered. */
 final class ParcelStatus
 {
     public const DRAFT = 'draft';

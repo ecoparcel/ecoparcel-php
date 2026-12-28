@@ -31,7 +31,7 @@ final class ServicePoint
         public readonly string $type,
         /** Often opening hours or how to find it. */
         public readonly string|null $description,
-        /** Kilometres from the address of the order. */
+        /** Kilometres from the address of the order, or from the spot you sent. */
         public readonly float|null $distance_km,
     ) {
     }

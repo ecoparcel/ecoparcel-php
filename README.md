@@ -6,7 +6,7 @@
 
 [Ecoparcel](https://www.ecoparcel.eu/) · [Developer docs](https://www.ecoparcel.eu/docs/) · [API reference](https://www.ecoparcel.eu/docs/api/) · [All SDKs](https://www.ecoparcel.eu/docs/sdk/)
 
-Ecoparcel is a courier for parcels and pallets across Europe. This SDK has one method for each of the 14 calls of the Ecoparcel API v2. PHP 8.1 or newer with the `curl` and `json` extensions, nothing else.
+Ecoparcel is a courier for parcels and pallets across Europe. This SDK has one method for each of the 24 calls of the Ecoparcel API v2. PHP 8.1 or newer with the `curl` and `json` extensions, nothing else.
 
 ```bash
 composer require ecoparcel/sdk
@@ -69,8 +69,18 @@ Wherever a call takes an `order`, pass our order id or your own `reference`.
 | `$client->getLabel($order)` | Download the label file |
 | `$client->getTracking($code)` | Track a shipment |
 | `$client->listServicePoints($order)` | Lockers and parcel shops for an order |
+| `$client->findAddresses($query)` | Find an address and its coordinates |
 | `$client->updateOrder($order, ...)` | Change an unpaid order |
 | `$client->payOrder($order, ...)` | Pay an unpaid order |
+| `$client->listPackages()` | List the packages of My Packages |
+| `$client->createPackage(...)` | Save a package |
+| `$client->updatePackage($package_id, ...)` | Change a package |
+| `$client->deletePackage($package_id)` | Delete a package |
+| `$client->estimateParcels(items: [...])` | Which parcels your products travel in |
+| `$client->listAddresses(...)` | List the addresses of My Addresses |
+| `$client->createAddress(...)` | Save an address |
+| `$client->updateAddress($address_id, ...)` | Change a saved address |
+| `$client->deleteAddress($address_id)` | Delete a saved address |
 | `$client->getBalance()` | Your balance and what a payment can use |
 | `$client->listWebhooks()` | List webhooks |
 | `$client->createWebhook(url: ..., events: [...])` | Add a webhook. Its `secret` is shown once |

@@ -7,7 +7,7 @@ namespace Ecoparcel\Sdk\Api;
 /** @internal */
 final class Facts
 {
-    public const SDK_VERSION = '1.0.0';
+    public const SDK_VERSION = '1.1.0';
     public const API_VERSION = '2.0.0';
     public const WEBHOOK_EVENTS = [
         'label.ready' => LabelReadyEvent::class,

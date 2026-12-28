@@ -4,7 +4,7 @@ declare(strict_types=1);
 
 namespace Ecoparcel\Sdk\Api;
 
-/** The points this order can use, nearest first. A side where the courier comes to the door is empty. */
+/** The points this order can use, nearest first. A side where the courier comes to the door is empty, and so is one without an address. */
 final class ServicePoints
 {
     public function __construct(

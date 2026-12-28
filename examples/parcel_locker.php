@@ -37,6 +37,7 @@ $draft = $client->createOrder(
         'email' => 'erika@example.com',
     ],
     parcels: [['weight' => 2, 'length' => 30, 'width' => 20, 'height' => 10, 'description' => 'Books', 'value' => '45.00']],
+    currency: 'EUR',
     transportation_type: TransportationType::LOCKER_TO_LOCKER,
 );
 $points = $client->listServicePoints($draft->id);

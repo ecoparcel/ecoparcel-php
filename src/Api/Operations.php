@@ -326,6 +326,7 @@ abstract class Operations
      * @param TransportationType::*|null $transportation_type How the parcel travels.
      * @param ServiceVariant::*|null $variant `economy` is the cheapest.
      * @param string|null $currency Currency of this call: of every `value` of `parcels` and `unit_value` of `customs`. We turn them into EUR at our daily rate. Empty means EUR. Prices, `expected_total` and every charge stay in EUR.
+     * @param PackageType::*|null $package_type Parcels or pallets. Send `parcels` to match.
      */
     public function updateOrder(
         string $order,
@@ -341,8 +342,9 @@ abstract class Operations
         ?string $transportation_type = null,
         ?string $variant = null,
         ?string $currency = null,
+        ?string $package_type = null,
     ): Order {
-        return $this->connection->call(Order::fromWire(...), 'PUT', Connection::path('/api/v2/orders/{order}', $order), body: Connection::fields(compact('add_ons', 'collection_date', 'consignee', 'consignee_point', 'currency', 'customs', 'parcels', 'reference', 'shipper', 'shipper_point', 'transportation_type', 'variant')));
+        return $this->connection->call(Order::fromWire(...), 'PUT', Connection::path('/api/v2/orders/{order}', $order), body: Connection::fields(compact('add_ons', 'collection_date', 'consignee', 'consignee_point', 'currency', 'customs', 'package_type', 'parcels', 'reference', 'shipper', 'shipper_point', 'transportation_type', 'variant')));
     }
 
     /**

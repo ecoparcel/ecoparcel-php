@@ -15,4 +15,8 @@ final class OrderSource
     public const ETSY = 'etsy';
     public const BIGCOMMERCE = 'bigcommerce';
     public const ODOO = 'odoo';
+    public const EBAY = 'ebay';
+    public const MAGENTO = 'magento';
+    public const OPENCART = 'opencart';
+    public const WIX = 'wix';
 }
